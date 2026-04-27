@@ -7,14 +7,21 @@ import Hollywood from './components/Hollywood';
 import Technology from './components/Technology';
 import Fitness from './components/Fitness';
 import Food from './components/Food';
+import Details from './components/Details';
 
 const App = () => {
   return (
     <>
       <BrowserRouter>
-
         <Navbar/>
 
+        {/* <Link to="/">Home</Link>
+        <Link to="/bollywood">Bollywood</Link>
+        <Link to="/hollywood">Hollywood</Link>
+        <Link to="/technology">technology</Link>
+        <Link to="/fitness">fitness</Link>
+        <Link to="/food">Food</Link> */}
+        
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/bollywood" element={<Bollywood />} />
@@ -22,6 +29,8 @@ const App = () => {
           <Route path="/technology" element={<Technology />} />
           <Route path="/fitness" element={<Fitness />} />
           <Route path="/food" element={<Food />} />
+          <Route path="/details/:id" element={<Details />} />
+          
         </Routes>
       </BrowserRouter>
 
